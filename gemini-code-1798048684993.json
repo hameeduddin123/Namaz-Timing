@@ -1,9 +1,0 @@
-{
-  "name": "Namaz Timings & Islamic Calendar",
-  "short_name": "Namaz Timings",
-  "start_url": "./index.html",
-  "display": "standalone",
-  "background_color": "#f4f7f5",
-  "theme_color": "#0f5132",
-  "description": "Offline, ad-free Namaz timings with Maslak, Makruh alerts, Hijri calendar, and .ics export."
-}
